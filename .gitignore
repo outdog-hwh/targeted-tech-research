@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Evidence & Output (generated during runs, not source)
+evidence/
+output/
+execution_meta.json
+*.log
+
+# Secrets
+.env
+*.key
+*.pem
